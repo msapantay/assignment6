@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="swipebox/css/swipebox.css">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+<style>
+	*{box-sizing: border-box;}
+div.container {
+    width: 80%;
+    border: 1px solid wheat;
+	margin: 0 auto;
+}
+
+body {
+	font-family: "Open Sans", sans-serif;
+}
+
+header, footer {
+    padding-top: 1em;
+    color: white;
+    background-color:wheat;
+    clear: left;
+    text-align: center;
+}
+
+nav {
+    background-color: #246b85;
+	padding: 10px;
+}
+
+li {
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+	font-variant: small-caps;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+	margin: 0;
+	overflow: hidden;
+	background-color: #246b85;
+	}
+	
+
+/*nav ul {
+    list-style-type: none;
+    padding: 0;
+	margin: 0;
+	background-color: #918D8E;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	
+}*/
+	
+nav ul li{
+	float: left;
+	width: 20%;
+}
+	
+ ul a {
+    text-decoration: none;
+	color: #fff;
+}
+
+article {
+	width: 100%;
+    border-left: 1px solid white;
+    padding: 1em;
+    overflow: hidden;
+}
+div.main{
+		
+	}
+	/*.slideshow{
+		margin-top: 30px;
+		display: flex;
+		flex-direction: row;
+		flex-wrap: wrap;
+		justify-content: space-around;
+	}
+	.slideshow a{
+		flex-basis: auto;
+		
+	}*/
+	
+</style>
+	
+</head>
+<body>
+
+<div class="container">
+
+<header>
+   <h1>Morgan Sapantay's Photo Gallery</h1>
+	 <nav>
+    <ul>
+		<li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Contact</a></li>
+	  <li><a href="#">Rates</a></li>
+      </ul>
+  </nav>
+</header>
+<div class="slideshow">
+	<a href="images/morgan_sapantay_proj3 copy_large.jpeg" class="swipebox" title="Music Festival Poster">
+<img src="images/thumbnail/morgan_sapantay_proj3_large_copy.jpeg" alt="image"></a>
+	<a href="images/morgan_sapantay_proj4_copy_large.jpeg" class="swipebox" title="Web Icons">
+<img src="images/thumbnail/morgan_sapantay_proj4_large_copy_2.jpeg" alt="image"></a>
+<a href="images/text_poems_morgan_sapantay_large_copy.jpeg" class="swipebox" title="Text Poem">
+	<img src="images/thumbnail/textpoems_morgan_sapantay_copy_2.jpg" alt="image"></a>
+	
+	
+
+
+</div>
+<div class="main">
+ 
+  
+  <article>
+    <h1>Photos</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum, nihil possimus! Labore amet asperiores in porro? Illum quasi vel necessitatibus minus molestiae ut, modi, explicabo incidunt, atque ipsam aspernatur voluptatum.</p>
+    <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.</p>
+  </article>
+</div>
+<footer>Copyright &copy; W3Schools.com</footer>
+
+</div>
+
+<script src="swipebox/js/jquery-2.1.0.min.js"></script>
+<script src="swipebox/js/jquery.swipebox.js"></script>
+<script type="text/javascript">
+	;( function( $ ) {
+	
+		$( '.swipebox' ).swipebox();
+	
+	} )( jQuery );
+	</script>
+	
+</body>
+</html>
+
